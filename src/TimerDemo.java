@@ -53,7 +53,7 @@ public class TimerDemo {
         stopper.schedule(new TimerTask() {
             @Override
             public void run() {
-                log("Останавливаю периодический таймер");
+                log("Останавливаю периодический мама");
                 periodicTimer.cancel();
                 periodicTimer.purge();
                 afterDelayTimer.cancel();
